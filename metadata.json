@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GeoMind",
+  "description": "An intelligent map-based chatbot capable of exploring local places, searching the web, and advanced reasoning using Google Gemini's specialized models.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
